@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "hittint",
+  "version": "1.0.0",
+  "name": "HitTint",
+  "description": "Set hurt overlay RGB colour and opacity percentage for living entities.",
+  "authors": [
+    "worldw1"
+  ],
+  "environment": "client",
+  "license": "All Rights Reserved",
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "entrypoints": {
+    "client": [
+      "dev.worldw1.hittint.HitTint"
+    ]
+  },
+  "contact": {
+    "sources": "https://github.com/worldw1/HitTint"
+  },
+  "mixins": [
+    "hittint.mixins.json"
+  ],
+  "icon": "icon.png"
+}
