@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "hittint",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "HitTint",
   "description": "Set hurt overlay RGB colour and opacity percentage for living entities.",
   "authors": [
